@@ -36,3 +36,20 @@
 | ------------------- | ------------------------- |
 | `npx sn w <name>` | **w**idget                |
 | `npx sn lw <name>` | **l**ayouted **w**idget - widget with separated view layout |
+
+## Example
+
+```bash
+# Scaffold Product entity and ProductStore
+npx sn se product
+# Scaffold OrderService with ProductStore injected
+npx sn s order i:ProductStore
+# Scaffold ShopController with OrderService injected
+npx sn c shop i:OrderService
+
+# Implement the required code in the scaffolded modules
+
+# Generate API routes and React Query hooks for all controllers
+npx sn rq
+```
+
