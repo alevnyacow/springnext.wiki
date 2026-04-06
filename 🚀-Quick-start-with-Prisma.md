@@ -1,5 +1,3 @@
-# 🚀 Quick start with Prisma
-
 Assuming you have:
 
 - `Next.js` project with a generated `Prisma` client
@@ -7,7 +5,7 @@ Assuming you have:
 - enabled `experimentalDecorators` and `emitDecoratorMetadata` in `compilerOptions` section of `tsconfig.json`
 - configured `@tanstack/react-query`
 
-## Setup
+# Setup
 
 ```bash
 # install SpringNext with peer dependencies
@@ -19,7 +17,7 @@ npx sn init prismaClientPath:@/generated/prisma/client
 
 Then plug your `Prisma` adapter in scaffolded `/server/infrastructure/prisma/client.ts` file.
 
-## Scaffolding CRUD operations for `User`
+# Scaffolding CRUD operations for `User`
 
 ```bash
 npx sn crud-api user
