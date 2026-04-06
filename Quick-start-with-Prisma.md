@@ -38,6 +38,8 @@ app/api/user/... # api routes
 ui/shared/queries/user/... # react queries
 ```
 
+# Describing entity and stores
+
 Then tweak a few files:
 
 - `/domain/entities/user/user.entity.ts` → entity schema
