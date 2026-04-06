@@ -1,1 +1,0 @@
-SpringNext guides and best practices.
